@@ -161,7 +161,7 @@ Ten tools cover the Feedback lifecycle up to production release.
 | `list` | Browse one Project's active or archived Feedback, filterable by status, priority, or an AI-selected label. `archived: true` cannot be combined with `status` |
 | `detail` | Read-only deep dive for active or archived Feedback. Returns server-rendered markdown for reading plus `structuredContent` with every raw field — selector, console errors, AI triage analysis, the reporter's `annotations` and `breadcrumbs`, the `ai_clarification_messages` exchange, the viewport (`screen_width` / `screen_height` / `reporter_language`), and `ai_triage_status` / `ai_triage_error` so a failed triage is not mistaken for one that never ran |
 | `pick` | Claim a feedback item. Sets it to `in_progress` and returns the same markdown + `structuredContent` context in one call |
-| `respond` | Send final user-confirmed text as a One-way Reporter Notice, queue delivery, and close received Feedback as `responded`; the Agent must never generate and send the body autonomously |
+| `respond` | Send final user-confirmed text as a One-way Reporter Notice, queue delivery, and close received or in-progress Feedback as `responded`; the Agent must never generate and send the body autonomously |
 | `archive` | Hide one Unclaimed Feedback from active views without changing its workflow status |
 | `restore` | Return one archived Feedback to active views |
 | `ready` | Save the factual implementation summary and move committed work to `pending_release`; the calling Agent must first verify the exact Feedback trailer in reachable Git history |

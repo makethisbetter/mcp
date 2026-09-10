@@ -8,7 +8,7 @@ export function registerRespondTool(server: McpServer, client: MakeThisBetterCli
   server.registerTool("respond", {
     title: "Respond and Close Feedback",
     description: [
-      "Send the final user-confirmed One-way Reporter Notice and close received Feedback.",
+      "Send the final user-confirmed One-way Reporter Notice and close received or in-progress Feedback.",
       "Do not generate and send a response autonomously. The body must be the user's final text.",
       "The optional subject defaults to the Reporter Language when omitted.",
     ].join(" "),
